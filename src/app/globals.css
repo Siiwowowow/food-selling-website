@@ -1,26 +1,26 @@
+/* 1️⃣ Google Fonts import – must be first */
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Lato:wght@300;400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bartle&display=swap');
+/* 2️⃣ Tailwind directives */
+@tailwind utilities;
 @import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+@plugin "daisyui";
+/* 3️⃣ Global font settings */
+/* Body text – Lato */
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Lato', sans-serif;
+  font-weight: 400; /* Default weight */
+  font-style: normal; /* Default style */
+}
+
+/* Heading text – BBH Bogle */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'BBH Bogle', sans-serif;
+  font-weight: 300; /* normal */
+  font-style: normal; /* normal */
+}
+.bbh-bartle-regular {
+  font-family: "BBH Bartle", sans-serif;
+  font-weight: 200;
+  font-style: normal;
 }
