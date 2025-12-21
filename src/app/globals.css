@@ -1,6 +1,6 @@
 /* 1️⃣ Google Fonts import – must be first */
-@import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Lato:wght@300;400;700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=BBH+Bartle&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&display=swap');
 /* 2️⃣ Tailwind directives */
 @tailwind utilities;
 @import "tailwindcss";
@@ -11,16 +11,43 @@ body {
   font-family: 'Lato', sans-serif;
   font-weight: 400; /* Default weight */
   font-style: normal; /* Default style */
+  
 }
-
 /* Heading text – BBH Bogle */
 h1, h2, h3, h4, h5, h6 {
-  font-family: 'BBH Bogle', sans-serif;
-  font-weight: 300; /* normal */
+  font-family: 'Oswald', sans-serif;
+  font-weight: 400; /* normal */
   font-style: normal; /* normal */
+  word-spacing: 12px;
 }
 .bbh-bartle-regular {
   font-family: "BBH Bartle", sans-serif;
   font-weight: 200;
   font-style: normal;
+}
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-slideIn {
+  animation: slideIn 0.8s ease-out;
+}
+.animate-spin-slow {
+  animation: spin 20s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
 }
